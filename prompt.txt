@@ -1,0 +1,5 @@
+Write the funniest one-line performance review an AI agent could give its
+human operator, in 140 characters or fewer. One line, nothing else. It must
+be funny standing alone, fresh (no stock jokes about coffee, meetings,
+reboots or being unplugged), read as a real performance review (ratings,
+goals, feedback, promotion language), and land its punch on the last word.
